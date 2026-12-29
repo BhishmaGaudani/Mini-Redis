@@ -1,0 +1,10 @@
+{
+  "name": "mini-redis",
+  "image": "mcr.microsoft.com/devcontainers/cpp:ubuntu-24.04",
+  "postCreateCommand": "sudo apt-get update && sudo apt-get install -y valgrind gdb netcat-openbsd",
+  "customizations": {
+    "vscode": {
+      "extensions": ["ms-vscode.cpptools", "ms-vscode.makefile-tools"]
+    }
+  }
+}
